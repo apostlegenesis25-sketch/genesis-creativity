@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genesis Creativity and Stylish Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0d47a1, #1976d2);
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+      background: rgba(0,0,0,0.2);
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #ffd700;
+    }
+    p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: #ffd700;
+      color: #0d47a1;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #fff;
+      color: #0d47a1;
+    }
+    footer {
+      padding: 20px;
+      background: rgba(0,0,0,0.3);
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Genesis Creativity and Stylish Hub</h1>
+    <p>Where creativity meets style. We design, brand, and build stunning digital experiences.</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+  </header>
+
+  <section style="padding:50px 20px;">
+    <h2 style="color:#ffd700;">What We Do</h2>
+    <p>Web Design • Branding • Graphics • Creative Solutions</p>
+  </section>
+
+  <section id="contact" style="padding:50px 20px; background:rgba(255,255,255,0.1);">
+    <h2 style="color:#ffd700;">Contact Us</h2>
+    <p>Email: info@genesiscreativity.com</p>
+    <p>Phone: +260 XXX XXX XXX</p>
+  </section>
+
+  <footer>
+    © 2026 Genesis Creativity and Stylish Hub. All rights reserved.
+  </footer>
+</body>
+</html>
